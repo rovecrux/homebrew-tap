@@ -9,7 +9,7 @@ Command-line entrance to the Keyvoke secret service, for a person or a CI job. S
 ### Install with Homebrew
 
 ```bash
-brew install carlos-space/tap/keyvoke
+brew install unikeel/tap/keyvoke
 ```
 
 ### Install with curl
@@ -19,7 +19,7 @@ Set the version and your platform, then run the rest as one command. It download
 ```bash
 VERSION=0.11.0
 PLATFORM=linux-arm64   # darwin-arm64, linux-arm64 or linux-amd64
-BASE="https://github.com/carlos-space/homebrew-tap/releases/download/keyvoke-cli/v${VERSION}"
+BASE="https://github.com/rovecrux/homebrew-tap/releases/download/keyvoke-cli/v${VERSION}"
 ARCHIVE="keyvoke-${VERSION}-${PLATFORM}.tar.gz"
 curl -fsSLO "${BASE}/${ARCHIVE}" &&
   curl -fsSLO "${BASE}/keyvoke-${VERSION}.sha256" &&
